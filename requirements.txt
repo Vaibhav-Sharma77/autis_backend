@@ -3,7 +3,8 @@ flask-cors==4.0.0
 numpy==1.26.4
 pandas==2.2.1
 joblib==1.3.2
-scikit-learn==1.4.1
+
+scikit-learn==1.3.2
 tensorflow==2.15.0
 xgboost
 scikit-image==0.22.0
