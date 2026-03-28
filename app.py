@@ -188,5 +188,10 @@ def index():
     return jsonify({"message": "AutiScan API v2.0 - Use React frontend at http://localhost:3000"})
 
 
+# if __name__ == "__main__":
+#     app.run(debug=True, port=5000)
+
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    import os
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port, debug=False)
